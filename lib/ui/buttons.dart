@@ -317,7 +317,7 @@ class Buttons {
                               shape: CircleBorder(),
                           ),
                           onPressed: () {
-                              Input.add_item('±');
+                              Input.add_item('PlusMinus');
                           },
                           child: Text(
                               '±',

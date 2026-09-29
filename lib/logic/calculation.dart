@@ -1,4 +1,4 @@
-    import 'package:calculator/main.dart';
+import 'package:calculator/main.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widget_previews.dart';
 
@@ -106,7 +106,7 @@ class Calculation {
                 }
             }
 
-            print('new_list output: $new_list');
+            print('new_list: $new_list');
         }
 
         //result_double = new_list[0].toDouble();
